@@ -63,6 +63,8 @@ Find the row that matches what you are doing and load that skill.
 
 **Adding or extending a skill** (recording a newly proven fact, splitting an oversized skill, creating a skill for a new area): load `skill-authoring`.
 
+**Writing a resource manager that exposes values as files** (a directory mount, `ENOENT` on your own paths, `EACCES` for root, stopping the dispatch thread): load `qnx-resmgr-file-per-point`.
+
 **A platform-level problem** (a missing Linux syscall, a link error for sockets or regex, a stack-size segfault, a header difference, a toolchain quirk): load `qnx-platform-facts`.
 
 ## Skill map
@@ -74,6 +76,7 @@ qnx-porting (this router)
 ├── qnx-apk-packaging         end-to-end port-to-PR workflow + validation gate
 ├── qnx-port-reporting        after-action REPORT.md per port
 ├── aports-patch-creation     patch workflow and format gate
+├── qnx-resmgr-file-per-point resource manager with one file per value
 └── skill-authoring           how to add or extend a skill in this repo
 ```
 
